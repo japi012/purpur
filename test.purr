@@ -1,0 +1,5 @@
+square(Int ~ Int):
+    dup (*) ;
+
+f(Int Int Int ~ Int):
+    drop dup square + square - abs;
